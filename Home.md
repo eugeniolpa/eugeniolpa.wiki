@@ -34,13 +34,19 @@ Once we connect to a shell through Netcat, we will notice that we can only type 
 There are multiple methods to do this. For our purposes, we will use the python/stty method. In our netcat shell, we will use the following command to use python to upgrade the type of our shell to a full TTY:
 
 `eugeniolpa@htb[/htb]$ python -c 'import pty; pty.spawn("/bin/bash")'`
+
 After we run this command, we will hit ctrl+z to background our shell and get back on our local terminal, and input the following stty command:
 
 `www-data@remotehost$ ^Z`
+
 `eugeniolpa@htb[/htb]$ stty raw -echo`
+
 `eugeniolpa@htb[/htb]$ fg`
+
 `[Enter]`
+
 `[Enter]`
+
 `www-data@remotehost$`
 
 Once we hit fg, it will bring back our netcat shell to the foreground. At this point, the terminal will show a blank line. We can hit enter again to get back to our shell or input reset and hit enter to bring it back. At this point, we would have a fully working TTY shell with command history and everything else.
