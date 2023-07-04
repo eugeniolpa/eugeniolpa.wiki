@@ -21,3 +21,7 @@ _**## SCANNING NETWORK:**_
 ** https://prettier.io/
 ** https://jsconsole.com/ (Ejecución de código)
 ** https://beautifytools.com/javascript-obfuscator.php# (Ofuscador JavaScript)
+
+
+# SMB
+* MAN smbclient: https://www.samba.org/samba/docs/current/man-html/smbclient.1.html
