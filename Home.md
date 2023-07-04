@@ -11,13 +11,13 @@ _**## SCANNING NETWORK:**_
 
 # Codificación y Cryptografía
 
-De/Codificación: https://www.boxentriq.com/ (base64, Hex,...)
+* De/Codificación: https://www.boxentriq.com/ (base64, Hex,...)
 
 
 # Análisis código
 
 * Java Script:
-http://www.jsnice.org/ (Pasa de código "feo" a "bonito")
-https://prettier.io/
-https://jsconsole.com/ (Ejecución de código)
-https://beautifytools.com/javascript-obfuscator.php# (Ofuscador JavaScript)
+** http://www.jsnice.org/ (Pasa de código "feo" a "bonito")
+** https://prettier.io/
+** https://jsconsole.com/ (Ejecución de código)
+** https://beautifytools.com/javascript-obfuscator.php# (Ofuscador JavaScript)
