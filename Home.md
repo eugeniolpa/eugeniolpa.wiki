@@ -18,8 +18,11 @@ _**## SCANNING NETWORK:**_
 
 * Java Script:
 ** http://www.jsnice.org/ (Pasa de código "feo" a "bonito")
+
 ** https://prettier.io/
+
 ** https://jsconsole.com/ (Ejecución de código)
+
 ** https://beautifytools.com/javascript-obfuscator.php# (Ofuscador JavaScript)
 
 
