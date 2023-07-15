@@ -40,7 +40,7 @@ _**## SCANNING NETWORK:**_
 `sudo php -r "system('$CMD');"`
 
 
-# Upgrading TTY
+## Upgrading TTY
 
 Once we connect to a shell through Netcat, we will notice that we can only type commands or backspace, but we cannot move the text cursor left or right to edit our commands, nor can we go up and down to access the command history. To be able to do that, we will need to upgrade our TTY. This can be achieved by mapping our terminal TTY with the remote TTY.
 
