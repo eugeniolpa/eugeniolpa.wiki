@@ -81,3 +81,21 @@ The first command showed us the TERM variable, and the second shows us the value
 `www-data@remotehost$ stty rows 67 columns 318`
 
 Once we do that, we should have a netcat shell that uses the terminal's full features, just like an SSH connection.
+
+## Wireshark
+
+### Locate logins:
+
+http.request.method==POST
+
+### Locate machine causing DoS:
+
+Go to Statistics --> IPv4 Statistics --> Source and Destination Addresses
+
+Apply filter: `tcp.flags.syn==1 and tcp.flags.ack==0`
+
+In source IPv4, locate IP with bigger count (have to be attacker machine), and in Destination IPv4 Addresses locate IP with most count (have to be victim machine)
+
+### Locate machine causing DDoS:
+
+Same as DoS, but in source there will be various machines with most packets count, and in destination there will be one machine with most packets count.
