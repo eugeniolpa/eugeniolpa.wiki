@@ -86,7 +86,7 @@ Once we do that, we should have a netcat shell that uses the terminal's full fea
 
 ### Locate logins:
 
-http.request.method==POST
+`http.request.method==POST`
 
 ### Locate machine causing DoS:
 
