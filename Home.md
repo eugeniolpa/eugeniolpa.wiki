@@ -8,6 +8,11 @@ _**## SCANNING NETWORK:**_
 * `nmap -p- -sV ip` _service discovery all ports_
 * 
 
+# Brute force
+* Hydra
+** FTP: 
+
+`hydra -l chris -P /usr/share/seclists/Passwords/probable-v2-top1575.txt ftp://10.10.65.160 -V`
 
 # Codificación y Cryptografía
 
