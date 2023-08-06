@@ -18,6 +18,12 @@ _**## SCANNING NETWORK:**_
 
 * De/Codificación: https://www.boxentriq.com/ (base64, Hex,...)
 
+* PGP:
+
+- Fichero encriptado .pgp con fichero .asc
+
+Si tenemos estos dos ficheros el .asc contiene la clave privada
+
 
 # Análisis código
 
