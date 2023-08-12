@@ -24,6 +24,10 @@ _**## SCANNING NETWORK:**_
 
 Si tenemos estos dos ficheros el .asc contiene la clave privada
 
+** Criptool (Windows)
+
+
+
 
 # Análisis código
 
