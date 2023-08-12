@@ -23,7 +23,7 @@ _**## SCANNING NETWORK:**_
 
 - Metasploit auxiliary/scanner/http/wordpress_login_enum
 
-##SQLi
+## SQLi
 
 - Auth bypass: admin'OR==1 –
 
